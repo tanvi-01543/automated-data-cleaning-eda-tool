@@ -1513,7 +1513,17 @@ cleaned_df = st.session_state["cleaned_df"]
 # 11. DUPLICATE ANALYSIS
 # =========================================================
 
-st.header("6. Duplicate Analysis")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">♻️ Duplicate Data Analysis</h2>
+    <p style="color: #64748B;">
+        Identify repeated records and monitor duplicate removal
+        to maintain a clean and reliable dataset.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 duplicate_count = int(cleaned_df.duplicated().sum())
 
@@ -1547,7 +1557,17 @@ else:
 # 12. OUTLIER DETECTION USING IQR
 # =========================================================
 
-st.header("7. Outlier Detection")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📉 Outlier Detection & Analysis</h2>
+    <p style="color: #64748B;">
+        Detect unusual values in numerical columns using statistical
+        techniques and understand their impact on your dataset.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 numeric_columns = cleaned_df.select_dtypes(
     include=np.number
@@ -1617,7 +1637,17 @@ else:
 # 13. STATISTICAL SUMMARY
 # =========================================================
 
-st.header("8. Statistical Summary")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📊 Statistical Summary</h2>
+    <p style="color: #64748B;">
+        Explore key statistical measures such as mean, median, standard
+        deviation, minimum and maximum values.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 st.dataframe(
     cleaned_df.describe(include="all").T,
