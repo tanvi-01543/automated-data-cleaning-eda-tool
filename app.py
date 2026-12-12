@@ -1175,7 +1175,15 @@ st.caption(
     "These are automated checks, not guaranteed corrections. "
     "Always review the recommendations before modifying data."
 )
-st.header("3. Data Quality Analysis")
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🔍 Data Quality Analysis</h2>
+    <p style="color: #64748B;">
+        Evaluate missing values, duplicates and overall dataset health.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 original_score = get_quality_score(original_df)
 cleaned_score = get_quality_score(cleaned_df)
@@ -1225,7 +1233,17 @@ st.dataframe(quality_details, use_container_width=True)
 # 9. MISSING VALUE ANALYSIS
 # =========================================================
 
-st.header("4. Missing Value Analysis")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🧹 Missing Value Analysis</h2>
+    <p style="color: #64748B;">
+        Identify missing data, understand its distribution and choose suitable
+        treatment methods for numerical and categorical columns.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 missing_data = pd.DataFrame({
     "Column": original_df.columns,
