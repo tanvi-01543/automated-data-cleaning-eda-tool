@@ -155,13 +155,25 @@ hr {
 </style>
 """, unsafe_allow_html=True)
 
-st.title("📊 Automated Data Cleaning & EDA Tool")
-st.write(
-    "Upload your dataset, analyze data quality, clean missing values, "
-    "explore patterns and download your cleaned data."
-)
 
-st.divider()
+# Professional Dashboard Header
+
+st.markdown("""
+<div style="
+    background: linear-gradient(90deg, #172B4D, #2563EB);
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+">
+    <h1 style="color: white; margin: 0; font-size: 32px;">
+        📊 Automated Data Cleaning & EDA Tool
+    </h1>
+    <p style="color: #E0E7FF; font-size: 16px; margin-top: 10px;">
+        Analyze • Clean • Visualize • Generate Reports
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 
 # =========================================================
@@ -930,19 +942,33 @@ cleaned_df = st.session_state["cleaned_df"]
 # 5. SIDEBAR
 # =========================================================
 
-st.sidebar.title("📌 Navigation")
 
 st.sidebar.markdown("""
-1. Dataset Overview
-2. Data Quality
-3. Missing Value Treatment
-4. Duplicate Treatment
-5. Outlier Detection
-6. Statistical Summary
-7. Data Visualization
-8. Correlation Analysis
-9. Download Reports
+<div style="text-align: center; padding: 15px 5px;">
+    <h2 style="color: white;">📊 Data Analytics</h2>
+    <p style="color: #CBD5E1; font-size: 13px;">
+        Cleaning & EDA Dashboard
+    </p>
+</div>
+<hr>
+""", unsafe_allow_html=True)
+
+st.sidebar.markdown("### 📌 PROJECT WORKFLOW")
+
+st.sidebar.markdown("""
+- 📁 Dataset Upload
+- 📊 Dataset Overview
+- 🔍 Data Quality Analysis
+- 🧹 Missing Value Treatment
+- ♻️ Duplicate Treatment
+- 📉 Outlier Detection
+- 📈 Statistical Summary
+- 📊 Data Visualization
+- 🔗 Correlation Analysis
+- 💡 Business Insights
+- 📄 Download Reports
 """)
+
 
 st.sidebar.divider()
 
@@ -961,7 +987,14 @@ st.sidebar.write(f"{len(file_bytes) / 1024:.2f} KB")
 # =========================================================
 # 6. DATASET OVERVIEW
 # =========================================================
-
+st.markdown("""
+<div style="margin-top: 25px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📊 Dataset Overview</h2>
+    <p style="color: #64748B;">
+        Get a quick snapshot of your uploaded dataset.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 st.header("1. Dataset Overview")
 
 col1, col2, col3, col4 = st.columns(4)
