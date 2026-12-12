@@ -1659,7 +1659,17 @@ st.dataframe(
 # 14. DATA VISUALIZATION
 # =========================================================
 
-st.header("9. Exploratory Data Analysis")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📈 Exploratory Data Analysis</h2>
+    <p style="color: #64748B;">
+        Discover patterns, trends and relationships in your dataset
+        through interactive charts and visual exploration.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 numeric_columns = cleaned_df.select_dtypes(
     include=np.number
@@ -1756,7 +1766,17 @@ else:
 # 15. CORRELATION ANALYSIS
 # =========================================================
 
-st.header("10. Correlation Analysis")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🔗 Correlation Analysis</h2>
+    <p style="color: #64748B;">
+        Understand relationships between numerical variables using
+        correlation coefficients and interactive heatmaps.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 if len(numeric_columns) >= 2:
 
@@ -1786,7 +1806,17 @@ else:
 # AUTOMATIC BUSINESS INSIGHTS
 # =========================================================
 
-st.header("10. Automatic Business Insights")
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">💡 Automatic Business Insights</h2>
+    <p style="color: #64748B;">
+        Discover meaningful patterns, important observations and
+        actionable insights generated automatically from your data.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
 
 st.write(
     "Automatically generated observations based on your dataset."
@@ -1825,8 +1855,15 @@ else:
 # 16. AUTOMATIC DATA QUALITY RECOMMENDATIONS
 # =========================================================
 
-st.header("11. Automatic Data Quality Recommendations")
-
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🛠️ Data Quality Recommendations</h2>
+    <p style="color: #64748B;">
+        Get automated suggestions to improve dataset quality,
+        reliability and consistency.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 st.write(
     "The application analyzes your dataset and suggests "
     "ways to improve data quality."
@@ -1864,7 +1901,15 @@ else:
 # 16. DOWNLOAD CLEANED DATASET
 # =========================================================
 
-st.header("11. Download Cleaned Dataset")
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📥 Download Cleaned Dataset</h2>
+    <p style="color: #64748B;">
+        Export your cleaned dataset in convenient formats
+        for further analysis and reporting.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 st.write("Download the latest cleaned dataset.")
 
@@ -1908,7 +1953,15 @@ st.download_button(
 # 17. DOWNLOAD CLEANING LOG
 # =========================================================
 
-st.header("12. Cleaning Activity Log")
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📋 Cleaning Activity Log</h2>
+    <p style="color: #64748B;">
+        Track all cleaning operations, including the methods applied,
+        values filled and rows removed.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 cleaning_log = st.session_state["cleaning_log"]
 
@@ -1935,7 +1988,15 @@ else:
 # 18. PDF REPORT
 # =========================================================
 
-st.header("13. Automated PDF Report")
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">📄 Automated PDF Report</h2>
+    <p style="color: #64748B;">
+        Generate and download a detailed PDF report of your
+        dataset analysis and cleaning activities.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 st.write(
     "Generate a report containing dataset information, "
@@ -1971,7 +2032,15 @@ except Exception as error:
 
 st.divider()
 
-st.header("14. Final Dataset Summary")
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🏁 Final Dataset Summary</h2>
+    <p style="color: #64748B;">
+        Review your final dataset statistics and overall data quality
+        after completing the cleaning process.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 col1, col2, col3, col4 = st.columns(4)
 
@@ -1989,6 +2058,16 @@ col4.metric(
 st.success(
     "Your dataset analysis and cleaning session is complete!"
 )
+
+st.markdown("""
+<div style="margin-top: 30px; margin-bottom: 15px;">
+    <h2 style="color: #172B4D;">🛠️ Data Quality Recommendations</h2>
+    <p style="color: #64748B;">
+        Get automated suggestions to improve dataset quality,
+        reliability and consistency.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 
 st.caption(
     "Note: This application uses Pandas and processes uploaded datasets "
