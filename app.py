@@ -1044,7 +1044,7 @@ if st.sidebar.button(
 # 7. COLUMN INFORMATION
 # =========================================================
 
-st.header("2. Column Information")
+st.header(" Column Information")
 
 column_info = pd.DataFrame({
     "Column": original_df.columns,
@@ -1065,7 +1065,7 @@ st.dataframe(column_info, use_container_width=True)
 # 8. ADVANCED DATA QUALITY CHECKS
 # =========================================================
 
-st.header("3. Advanced Data Quality Checks")
+st.header(" Advanced Data Quality Checks")
 
 st.write(
     "Automatically identify potential data quality problems "
@@ -1119,7 +1119,7 @@ else:
     )
 
 # 3. Outlier analysis
-st.subheader("3. Outlier Analysis - All Numerical Columns")
+st.subheader(" Outlier Analysis - All Numerical Columns")
 
 if outlier_results.empty:
     st.info("Not enough numerical data for outlier analysis.")
@@ -1160,7 +1160,7 @@ st.dataframe(
 )
 
 # 6. Data type issues
-st.subheader("6. Possible Data Type Issues")
+st.subheader(" Possible Data Type Issues")
 
 if datatype_issues.empty:
     st.success("No obvious numeric or date type issues detected.")
@@ -1279,7 +1279,7 @@ else:
 # 10. COLUMN-WISE MISSING VALUE TREATMENT
 # =========================================================
 
-st.header("5. Column-wise Missing Value Treatment")
+st.header(" Column-wise Missing Value Treatment")
 
 st.write(
     "Choose a different missing-value treatment for each column. "
@@ -2060,6 +2060,24 @@ st.success(
 )
 
 st.markdown("""
+<hr style="margin-top: 40px;">
+
+<div style="text-align: center; padding: 15px;">
+    <h4 style="color: #172B4D;">
+        📊 Automated Data Cleaning & EDA Tool
+    </h4>
+    <p style="color: #64748B; font-size: 13px;">
+        Built with Python | Streamlit | Pandas | NumPy | Plotly
+    </p>
+    <p style="color: #94A3B8; font-size: 12px;">
+        Data Cleaning • Exploratory Data Analysis • Automated Reporting
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
+
+
+st.markdown("""
 <div style="margin-top: 30px; margin-bottom: 15px;">
     <h2 style="color: #172B4D;">🛠️ Data Quality Recommendations</h2>
     <p style="color: #64748B;">
@@ -2073,3 +2091,5 @@ st.caption(
     "Note: This application uses Pandas and processes uploaded datasets "
     "in memory. Large files may require additional memory."
 )
+
+
